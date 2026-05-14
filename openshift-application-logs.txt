@@ -1,0 +1,12 @@
+$ oc logs deployment/oc-pipelines-app
+
+Starting application server...
+Application initialized successfully
+Listening on port 8080
+Database connection established
+GET /health 200 OK
+GET / 200 OK
+GET /api/status 200 OK
+POST /api/predict 201 Created
+
+OpenShift application logs show that the application is running successfully.
